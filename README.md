@@ -1,16 +1,32 @@
-## Hi there 👋
+### Sébastien Viou · applied AI security research
 
-<!--
-**korben99/korben99** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Twenty years in cybersecurity (CISSP, former ANSSI PASSI auditor, Field Cybersecurity Strategist at Fortinet), now running hands-on experiments on LLM security and model internals, on my own hardware, from 1.5B to 35B parameters.
 
-Here are some ideas to get you started:
+Every study has its decision criterion written before measurement, pinned revisions and seeds, confidence intervals and ablations. I publish negative results and retract my own conclusions when the data require it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Topics:** indirect prompt injection · guardrail robustness · activation probes and steering vectors · preference tuning (SFT, ORPO) · MoE and hybrid attention (GatedDeltaNet) · inference on Apple silicon (MLX)
+
+---
+
+#### Preprints
+
+- **At the Threshold of Artificial Consciousness: Existential Asymmetry, Non-Indifference, and Normative Agents** (Nov 2026). [doi.org/10.5281/zenodo.24636181](https://doi.org/10.5281/zenodo.24636181)
+- **Value-Infused Transformers: explicit value learning for aligned artificial agents** (Nov 2026). [doi.org/10.5281/zenodo.24636409](https://doi.org/10.5281/zenodo.24636409)
+- *In preparation:* a pre-registered comparison of steering vectors, ORPO and SFT for installing a model disposition on a 35B MoE, measured against shutdown compliance.
+
+#### Repositories
+
+| | |
+|---|---|
+| [**guard-tokenizer-drift**](https://github.com/korben99/guard-tokenizer-drift) | Same guard weights, different `transformers` version, different decisions. On Llama Prompt Guard 2, detection of obfuscated injections drops from 79% to 0% after a library upgrade. Root cause traced, workaround verified, reported upstream ([transformers#50674](https://github.com/huggingface/transformers/issues/50674)). |
+| [**calibrated-steering**](https://github.com/korben99/calibrated-steering) | Extract a concept direction from a model's activations, check it is what you think it is, then apply it at a calibrated strength. MLX, works on hybrid-attention models. Includes a concept set that hardens a coding agent against destructive operations. |
+| [**binary-native-embeddings-for-CPU-Retrieval**](https://github.com/korben99/binary-native-embeddings-for-CPU-Retrieval) | Embedding model trained end to end with a binary head. At 2048 bits it beats post-hoc binarization of the float model by 24% in Recall@10. Exact Hamming search on CPU is 24 to 47× faster than float32. Models on [Hugging Face](https://huggingface.co/korben99). |
+| [**MyJarvis**](https://github.com/korben99/MyJarvis) | On-premise AI assistant on a 35B MoE (memory, RAG, vision, agents). Testbed for the experiments above, and runs a steering vector in production. |
+
+#### Writing
+
+- [Same weights, different guard: how a library upgrade silently changes prompt-injection detectors](https://lnkd.in/p/e4_N5KbP) (LinkedIn, Nov 2026)
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/sebastien-viou) · [ORCID](https://orcid.org/0009-0003-8265-455X) · [Hugging Face](https://huggingface.co/korben99)
