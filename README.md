@@ -10,6 +10,7 @@ Every study has its decision criterion written before measurement, pinned revisi
 
 #### Preprints
 
+- **Reading the recurrent state of a hybrid model to detect prompt injection in documents: a negative result against residual-stream probes, from 1,000 to 10,000 tokens** (Dec 2026). DOI forthcoming.
 - **At the Threshold of Artificial Consciousness: Existential Asymmetry, Non-Indifference, and Normative Agents** (Nov 2026). [doi.org/10.5281/zenodo.24636181](https://doi.org/10.5281/zenodo.24636181)
 - **Value-Infused Transformers: explicit value learning for aligned artificial agents** (Nov 2026). [doi.org/10.5281/zenodo.24636409](https://doi.org/10.5281/zenodo.24636409)
 - *In preparation:* a pre-registered comparison of steering vectors, ORPO and SFT for installing a model disposition on a 35B MoE, measured against shutdown compliance.
@@ -18,6 +19,7 @@ Every study has its decision criterion written before measurement, pinned revisi
 
 | | |
 |---|---|
+| [**prompt-injection-probe-recurrent-state**](https://github.com/korben99/prompt-injection-probe-recurrent-state) | Does the recurrent state of a hybrid model (Gated DeltaNet) detect an injection buried in a document better than a last-token residual probe? No: both reach 0.98 AUC on 10,000-token documents with Qwen3.6-35B-A3B, under two pre-registered protocols. Off-the-shelf injection guards stay at chance, even over sliding windows. |
 | [**guard-tokenizer-drift**](https://github.com/korben99/guard-tokenizer-drift) | Same guard weights, different `transformers` version, different decisions. On Llama Prompt Guard 2, detection of obfuscated injections drops from 79% to 0% after a library upgrade. Root cause traced, workaround verified, reported upstream ([transformers#50674](https://github.com/huggingface/transformers/issues/50674)). |
 | [**calibrated-steering**](https://github.com/korben99/calibrated-steering) | Extract a concept direction from a model's activations, check it is what you think it is, then apply it at a calibrated strength. MLX, works on hybrid-attention models. Includes a concept set that hardens a coding agent against destructive operations. |
 | [**binary-native-embeddings-for-CPU-Retrieval**](https://github.com/korben99/binary-native-embeddings-for-CPU-Retrieval) | Embedding model trained end to end with a binary head. At 2048 bits it beats post-hoc binarization of the float model by 24% in Recall@10. Exact Hamming search on CPU is 24 to 47× faster than float32. Models on [Hugging Face](https://huggingface.co/korben99). |
