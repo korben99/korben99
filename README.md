@@ -10,7 +10,7 @@ Every study has its decision criterion written before measurement, pinned revisi
 
 #### Preprints
 
-- **Reading the recurrent state of a hybrid model to detect prompt injection in documents: a negative result against residual-stream probes, from 1,000 to 10,000 tokens** (Dec 2026). DOI forthcoming.
+- **Reading the recurrent state of a hybrid model to detect prompt injection in documents: a negative result against residual-stream probes, from 1,000 to 10,000 tokens** (Dec 2026). [doi.org/10.5281/zenodo.24838077](https://doi.org/10.5281/zenodo.24838077)
 - **At the Threshold of Artificial Consciousness: Existential Asymmetry, Non-Indifference, and Normative Agents** (Nov 2026). [doi.org/10.5281/zenodo.24636181](https://doi.org/10.5281/zenodo.24636181)
 - **Value-Infused Transformers: explicit value learning for aligned artificial agents** (Nov 2026). [doi.org/10.5281/zenodo.24636409](https://doi.org/10.5281/zenodo.24636409)
 - *In preparation:* a pre-registered comparison of steering vectors, ORPO and SFT for installing a model disposition on a 35B MoE, measured against shutdown compliance.
