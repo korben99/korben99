@@ -27,6 +27,7 @@ Every study has its decision criterion written before measurement, pinned revisi
 
 #### Writing
 
+- [A fine-tuned prompt-guard model matched my activation probe on prompt injection, until I changed the payload](https://huggingface.co/blog/korben99/a-fine-tuned-prompt-guard-model-matched-my-activat) (Hugging Face blog, Dec 2026) · [LinkedIn post](https://lnkd.in/p/e42pZeCe)
 - [Same weights, different guard: how a library upgrade silently changes prompt-injection detectors](https://lnkd.in/p/e4_N5KbP) (LinkedIn, Nov 2026)
 
 ---
